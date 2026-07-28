@@ -17,7 +17,7 @@
     "dagre": "^0.8.5",
     "immer": "^11.1.15",
     "lucide-react": "^0.468.0",
-    "next": "16.2.6",
+    "next": "16.2.11",
     "react": "^18.3.0",
     "react-diff-viewer-continued": "4.3.0",
     "react-dom": "^18.3.0",
